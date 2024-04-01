@@ -37,7 +37,7 @@ To run the program on startup, you can create a systemd service:
 sudo nano /etc/systemd/system/rustberry-poe-monitor.service
 ```
 
-Paste the following into the file:
+Paste the following into the file (replace `yourUser` with your actual user name):
 ```bash
 [Unit]
 Description=RustBerry PoE Monitor
